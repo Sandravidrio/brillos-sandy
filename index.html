@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brillos Sandy | Joyería</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <img src="img/logotipo.jpeg" alt="Logo Brillos Sandy" class="logo">
+  <h1>Brillos Sandy</h1>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#video">Video</a>
+    <a href="#pedido">Pedido</a>
+  </nav>
+</header>
+
+<section id="inicio" class="hero">
+  <h2>Joyería elegante para cada ocasión</h2>
+  <p>Encuentra collares, anillos, pulseras y aretes con diseños modernos y delicados.</p>
+  <a href="#catalogo" class="boton">Ver catálogo</a>
+</section>
+
+<section id="catalogo">
+  <h2>Catálogo de productos</h2>
+
+  <div class="productos">
+    <div class="card">
+      <img src="img/imagen 1.jpg" alt="Joyería 1">
+      <h3>Collar Elegante</h3>
+      <p>$350 MXN</p>
+    </div>
+
+    <div class="card">
+      <img src="img/imagen 2.jpg" alt="Joyería 2">
+      <h3>Anillo con sirconia</h3>
+      <p>$280 MXN</p>
+    </div>
+
+    <div class="card">
+      <img src="img/imagen 3.jpg" alt="Joyería 3">
+      <h3>Anillos Dorados</h3>
+      <p>$220 MXN</p>
+    </div>
+
+    <div class="card">
+      <img src="img/imagen 4.jpg" alt="Joyería 4">
+      <h3>Set de Joyeria</h3>
+      <p>$190 MXN</p>
+    </div>
+
+    <div class="card">
+      <img src="img/imagen 5.jpg" alt="Joyería 5">
+      <h3>Set de Joyería</h3>
+      <p>$450 MXN</p>
+    </div>
+
+    <div class="card">
+      <img src="img/imagen 6.jpg" alt="Joyería 6">
+      <h3>Cadena Premium</h3>
+      <p>$390 MXN</p>
+    </div>
+  </div>
+</section>
+
+<section id="video">
+  <h2>Conoce nuestras piezas</h2>
+  <div class="video">
+ 
+
+    <video width="20%" controls autoplay muted loop>
+      <source src="joyeria.mp4" type="video/mp4">
+      Tu navegador no soporta videos.
+    </video>
+
+  </div>
+</section>
+  </div>
+</section>
+
+<section id="pedido">
+  <h2>Realiza tu pedido</h2>
+
+  <form id="formPedido">
+    <input type="text" id="nombre" placeholder="Tu nombre" required>
+
+    <select id="producto" required>
+      <option value="">Selecciona un producto</option>
+      <option value="Collar Elegante">Collar Elegante</option>
+      <option value="Anillo Dorado">Anillo Dorado</option>
+      <option value="Pulsera Fina">Pulsera Fina</option>
+      <option value="Aretes Brillantes">Aretes Brillantes</option>
+      <option value="Set de Joyería">Set de Joyería</option>
+      <option value="Cadena Premium">Cadena Premium</option>
+    </select>
+
+    <input type="tel" id="telefono" placeholder="Tu teléfono" required>
+
+    <textarea id="mensaje" placeholder="Mensaje adicional"></textarea>
+
+    <button type="submit">Enviar pedido</button>
+  </form>
+
+  <p id="respuesta"></p>
+</section>
+
+<footer>
+  <p>© 2026 Brillos Sandy | Sitio web de joyería</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
